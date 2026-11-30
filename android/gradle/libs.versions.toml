@@ -45,7 +45,7 @@ coil = "3.6.3"
 okhttp = "5.5.1"
 libxposed-api = "102.0.0"
 libxposed-service = "102.0.0"
-material-color-utilities = "6.0.0"
+material-color-utilities = "6.1.0"
 bouncycastle = "1.87"
 
 # Testing
@@ -64,7 +64,7 @@ androidx-test-orchestrator = "1.6.1"
 androidx-test-services = "1.6.0"
 
 # Code style
-spotless = "8.11.0"
+spotless = "8.12.0"
 ktlint = "1.8.0"
 compose-rules = "0.6.8"
 
