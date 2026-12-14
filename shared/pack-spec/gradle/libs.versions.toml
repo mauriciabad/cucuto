@@ -1,7 +1,7 @@
 # Versions checked on Maven Central and gradle.org on 2026-10-23 (latest stable releases).
 # Keep kotlin and kotlinx-serialization equal to tools/packer and android/: this build is compiled into both.
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinx-serialization = "1.13.0"
 json-schema-validator = "0.5.5"
 junit = "6.1.3"
