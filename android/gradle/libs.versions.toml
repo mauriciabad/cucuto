@@ -41,7 +41,7 @@ kotlinx-serialization = "1.13.0"
 
 # Third party
 hilt = "2.61"
-coil = "3.6.3"
+coil = "3.7.0"
 okhttp = "5.5.1"
 libxposed-api = "102.0.0"
 libxposed-service = "102.0.0"
