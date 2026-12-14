@@ -1,6 +1,6 @@
 # Versions checked on Maven Central and gradle.org on 2026-10-23 (latest stable releases).
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinx-serialization = "1.13.0"
 clikt = "5.2.1"
 kaml = "0.104.0"
